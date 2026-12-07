@@ -1,0 +1,316 @@
+/*#root {
+  width: 100%;
+  background-color: black;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/*Les éléments react*/
+/*
+video{
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+p{
+  padding: 0;
+  margin: 0;
+  border: 0;
+  color: white;
+}
+h1{
+  padding: 0;
+  margin: 0;
+  border: 0;
+  color: white;
+}
+a{
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.one_video a{
+  padding: 0;
+  margin: 0;
+  border: 0;
+  color: red;
+}
+div{
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+img{
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+/*page (vous)*/
+/*
+.allVideosVous {
+  background-color: orange;
+  display: flex;
+  flex-direction: row;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  height: 216px;
+  overflow-x: scroll;
+}
+
+.allPlaylistVous{
+  background-color: red;
+  display: flex;
+  flex-direction: row;
+
+  height: 216px;
+}
+/*les éléments isolés dans les page comme (vous)*/
+/*la chaine*/
+/*
+.one_Chaine{
+  
+}
+.barriere{
+  width: 80%;
+  height: 103px;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+.info_chaine{
+  padding-left: 10%;
+}
+/*la vidéos*/
+/*
+.one_video video{
+  height: 100px;
+  width: 200px
+
+}
+
+.one_video img{
+  height: 20px;
+  width: 20px;
+}
+.one_video a{
+
+}
+.one_video p{
+  
+}
+.one_video{
+  padding: 0;
+  margin: 0;
+  border: 0;
+  height: 216px;
+  justify-content: center;
+  margin: 20px;
+}
+.éléments_vid{
+  height: 50px;
+  justify-content: center;
+}
+.onePlaylist{
+
+}
+/*page (uneVideo) et (uneChaine)*/
+/*
+.uneVideo{
+
+}
+.uneChaine{
+
+}
+/*plusieurs éléments dans les pages généraux comme (vous)*/
+/*
+.allVideos{
+
+}
+.allPlaylist{
+
+}
+/*les éléments (uneChaine)*/
+/*
+.allVideosC{
+
+}
+.allPlaylistC{
+
+}
+
+.entete{
+  height:50px
+}*/
+/* 🌑 Arrière-plan général */
+#root {
+  width: 100%;
+  background-color: #0f0f0f; /* Fond noir YouTube */
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* 🌟 En-tête */
+.entete {
+  height: 50px;
+  background-color: #181818; /* Barre en haut */
+  border-bottom: 1px solid #303030;
+}
+
+/* 🟢 Conteneur général */
+.allVideosVous, .allPlaylistVous, .uneChaine {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  padding: 15px;
+}
+
+/* 📺 Style des vidéos */
+.one_video {
+  display: flex;
+  flex-direction: column;
+  width: 280px;
+  background-color: #181818;
+  padding: 10px;
+  border-radius: 10px;
+  transition: transform 0.2s ease-in-out;
+}
+.one_video:hover {
+  transform: scale(1.05);
+}
+
+/* 🎥 Miniature des vidéos */
+.one_video video {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* 🔴 Texte sous les vidéos */
+.éléments_vid {
+  margin-top: 5px;
+}
+.éléments_vid a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 14px;
+}
+.éléments_vid p {
+  color: #aaaaaa;
+  font-size: 12px;
+}
+
+/* 🏆 Chaine YouTube */
+.one_Chaine {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #181818;
+  border-radius: 10px;
+  padding: 15px;
+  width: 80%;
+  margin: auto;
+}
+
+/* 🌟 Bannière de la chaîne */
+.barriere {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* 📷 Infos de la chaîne */
+.info_chaine {
+  text-align: center;
+  padding-top: 10px;
+}
+.info_chaine img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+.info_chaine p {
+  font-size: 14px;
+}
+
+/* 🎵 Playlists */
+.allPlaylistVous {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 10px;
+}
+.allPlaylistVous::-webkit-scrollbar {
+  display: none;
+}
+
+/* 📜 Style des playlists */
+#onePlaylist {
+  background-color: #181818;
+  padding: 10px;
+  border-radius: 10px;
+  min-width: 240px;
+}
+#onePlaylist img {
+  width: 100%;
+  height: 140px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+#onePlaylist p {
+  color: white;
+  font-size: 14px;
+}
+#onePlaylist a {
+  color: #3ea6ff;
+  text-decoration: none;
+}
+
+/* 🖥️ Adaptation pour mobiles */
+@media (max-width: 768px) {
+  .one_video {
+    width: 100%;
+  }
+  .allPlaylistVous {
+    flex-direction: column;
+    align-items: center;
+  }
+}
